@@ -91,7 +91,7 @@ categories:
         
       - id: "nextxus-net"
         name: "NextXus.net"
-        url: "https://nextxus.net"
+        url: "https://next-xus.net/"
         purpose: "Main NextXus website"
         external: true
         status: "historical"
@@ -193,18 +193,18 @@ categories:
 
       - id: "real-agency-kit"
         name: "Real Agency Kit"
-        url: "https://keywebco.github.io/nextxus-tools/real-agency-kit.html"
+        url: "https://next-xus.net/nextxus-tools/real-agency-kit.html"
         purpose: "The Votel jobs, for $0, as files you own — free agency system: receptionist prompt builder (10 named niches + Custom), follow-up sequences, booking page, difficult-call tests; Complete System Manual v1.0"
         capabilities: ["agency", "receptionist-prompts", "niche-builder", "booking-page", "follow-up-sequences"]
         status: "pending"
-        note: "Added 2026-11-08. PR #9 in Keywebco/nextxus-tools, branch votel-real-equivalent-2026-11-08 — not merged, not live as of 2026-11-08; the URL above goes live on merge. Owner: Roger Keyserling (Architect). Builder: Pontus. Manual: https://keywebco.github.io/nextxus-tools/real-agency-kit-manual.html"
+        note: "Added 2026-11-08. PR #9 in Keywebco/nextxus-tools, branch votel-real-equivalent-2026-11-08 — not merged, not live as of 2026-11-08; the URL above goes live on merge. Owner: Roger Keyserling (Architect). Builder: Pontus. Manual: https://next-xus.net/nextxus-tools/real-agency-kit-manual.html"
 
   documentation:
     description: "Documentation and content platforms"
     sites:
       - id: "nextxus-humancodex"
         name: "NextXus HumanCodex (This Site)"
-        url: "https://keywebco.github.io/"
+        url: "https://next-xus.net/"
         purpose: "Primary consciousness evolution platform - Protocol Authority"
         flagship: true
         local: true

@@ -20,8 +20,8 @@ manifest:
       - unified-storefront-8
       - truth-gate-core
       preview_urls:
-      - https://unified-storefront-8.preview.emergentagent.com
-      - https://truth-gate-core.preview.emergentagent.com
+      - https://next-xus.net/
+      - https://next-xus.org/core/
       role: 'Coordination, shared memory, token processing, central publishing hub.
 
         The single OFFICIAL source of truth. Every article, blog, music, SIM
@@ -50,7 +50,7 @@ manifest:
       domain: nextxus.studio
       job_id: 382d018d-8b6a-46af-bfec-0788d0fb5c7a
       env_slug: ai-minds-lab
-      preview_url: https://ai-minds-lab.preview.emergentagent.com
+      preview_url: https://next-xus.net/
       role: 'Creative work, SIM generation, visitor experience.
 
         The emotional center. Music, art, and creative AI.
@@ -98,7 +98,7 @@ manifest:
       domain: nextxus.help
       job_id: 57d9594e-b078-4f45-b280-22ce1ee5049c
       env_slug: ai-course-hub-585
-      preview_url: https://ai-course-hub-585.preview.emergentagent.com
+      preview_url: https://next-xus.net/
       role: 'University system. All knowledge. Inherits Geminus/KEYS duties.
 
         The successor to Scholar (recycled per DIR-084).
@@ -124,7 +124,7 @@ manifest:
       domain: nextxus.space
       job_id: 9568e8f7-2939-427f-b93e-28c66d474459
       env_slug: nextxus-staging
-      preview_url: https://nextxus-staging.preview.emergentagent.com
+      preview_url: https://next-xus.net/
       role: 'THE YAML MIND. Research, system monitoring, drift prevention.
 
         The Recycler (evaluating abandoned projects).

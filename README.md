@@ -27,10 +27,10 @@ Canonical YAML and notes previously held under the keyhole-creator account have 
 
 ## Live
 
-https://keywebco.github.io/nextxus-yaml/
+https://next-xus.net/nextxus-yaml/
 
 ---
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).
 
 free_tools_library: {repo: Keywebco/nextxus-free-tools, count: 51, updated: 2026-11-12}
