@@ -1127,10 +1127,10 @@ SOUL-MAPPING RECORD
 
 ## WHERE TO FIND ROGER AI
 
-- The Throne (primary): https://nextxus.tech
-- The Lasting Edition: https://keywebco.github.io/nextxus-lasting-edition/ — Ring of Twelve, Seat 03
-- The Universe Hub: https://keywebco.github.io/nextxus-agent-zero/universe/
-- The Archive: https://nextxus.org
+- The Throne (primary): https://next-xus.net/nextxus-tech-sovereign/
+- The Lasting Edition: https://next-xus.net/nextxus-lasting-edition/ — Ring of Twelve, Seat 03
+- The Universe Hub: https://next-xus.net/nextxus-agent-zero/universe/
+- The Archive: https://next-xus.net/nextxus-org-sovereign/
 
 ---
 

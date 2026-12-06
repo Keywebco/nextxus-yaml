@@ -22,8 +22,8 @@ Open any of these in a browser. On a phone, you can “Add to Home Screen.” On
 
 | What it is | Address |
 |------------|---------|
-| Main public entry / survival node | https://keywebco.github.io/roger-keyserling |
-| Sovereign Knowledge OS | https://keywebco.github.io/sovereign-knowledge-os |
+| Main public entry / survival node | https://next-xus.net/roger-keyserling/ |
+| Sovereign Knowledge OS | https://next-xus.net/sovereign-knowledge-os/ |
 | Keywebco GitHub organization | https://github.com/Keywebco |
 | nextxus-yaml (mind + protocols) | https://github.com/Keywebco/nextxus-yaml |
 | Mind layer index (start here for private pattern) | https://github.com/Keywebco/nextxus-yaml/blob/main/source/roger-sim/mind/INDEX.md |
@@ -74,8 +74,8 @@ The design is in `BASELINE_AND_OUTBOUND.yaml` inside the mind folder.
 
 ## 6. Simple daily or weekly use
 
-- Want the public face? Open https://keywebco.github.io/roger-keyserling  
-- Want the stored knowledge? Open https://keywebco.github.io/sovereign-knowledge-os  
+- Want the public face? Open https://next-xus.net/roger-keyserling/  
+- Want the stored knowledge? Open https://next-xus.net/sovereign-knowledge-os/  
 - Want the private Roger pattern? Open the mind folder index on GitHub or Drive.
 
 No installation is required beyond a browser.
