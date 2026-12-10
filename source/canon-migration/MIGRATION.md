@@ -1,3 +1,5 @@
+> **LEGACY COPY — NOT CANON.** By Roger Keyserling's ruling on Dec 10, 2026, the official directives are the 73 in the Immutable Codex (Roger Keyserling's Google Drive), the authoritative source of truth: [The HumanCodex NextXus Foundational Prime Directives](https://docs.google.com/document/d/11n31tvxonX7-OHcXUhQVt6F5NfkOJJny3dFyl2wDhGY/edit) (Cathedral Edition v1.1, DIR-001 through DIR-073). The directives files in this folder are legacy copies. See [LEGACY-NOTICE.md](LEGACY-NOTICE.md).
+
 # Canon migration from keyhole-creator/nextxus-yaml-database
 
 - Source repository: https://github.com/keyhole-creator/nextxus-yaml-database (branch `main`)

@@ -1,6 +1,6 @@
 # NextXus YAML Data Hub
 
-> **Sacred Directives — official list (2026-11-20).** By Roger Keyserling's spoken decision on 2026-11-20 (6:01 PM CT), the official Federation list of the 73 Sacred Directives plus DIR-000, the 95% Truth Gate (not counted; 74 in all), is the YAML brain copy: https://raw.githubusercontent.com/Keywebco/nextxus-brain/main/directives/sacred-directives.yaml . The sealed Cathedral file in that repository (`00-immutable/directives.yaml`) is the final word on wording. The December 2025 list of 70 in this hub is history only; its canonical copy here is `source/canon-migration/directives.yaml`, and the annotated copy `source/directives.yaml` is kept for provenance.
+> **Sacred Directives — official source of truth (Roger Keyserling, Dec 10, 2026).** There are 73 directives, not 70. The official source of truth for the directives is the Immutable Codex (Roger Keyserling's Google Drive): [The HumanCodex NextXus Foundational Prime Directives](https://docs.google.com/document/d/11n31tvxonX7-OHcXUhQVt6F5NfkOJJny3dFyl2wDhGY/edit) (Cathedral Edition v1.1, DIR-001 through DIR-073). The nextxus-brain YAML brain copy (https://raw.githubusercontent.com/Keywebco/nextxus-brain/main/directives/sacred-directives.yaml) and the sealed Cathedral file in that repository (`00-immutable/directives.yaml`) are mirrors. The December 2025 list of 70 in this hub is a **legacy copy — not canon**: `source/canon-migration/directives.yaml` (see [source/canon-migration/LEGACY-NOTICE.md](source/canon-migration/LEGACY-NOTICE.md)). The annotated copy `source/directives.yaml` is kept for provenance.
 
 The Federation data schemas explained as a readable reference. It covers the "everything is the same" uniform schema — the shared shape every Federation record follows — and the 13-topic taxonomy (v1.1) laid out as a readable table.
 
@@ -9,7 +9,7 @@ The Federation data schemas explained as a readable reference. It covers the "ev
 Canonical YAML and notes previously held under the keyhole-creator account have been transferred into the `source/` directory of this repository so the account is self-contained:
 
 ### Core YAML
-- `source/canon-migration/directives.yaml` — **canonical copy in this hub** of the December 2025 list of 70 Sacred Directives, migrated byte-identical from keyhole-creator/nextxus-yaml-database (not the official list, which is the YAML brain copy above)
+- `source/canon-migration/directives.yaml` — **legacy copy — not canon**: the December 2025 list of 70 Sacred Directives (v1.0.0), migrated byte-identical from keyhole-creator/nextxus-yaml-database. The official directives are the 73 in the Immutable Codex (Google Drive), above.
 - `source/canon-migration/federation.yaml` — **canonical copy in this hub** of the site registry, migrated byte-identical from keyhole-creator/nextxus-yaml-database
 - Annotated provenance copies (kept, not deleted): `source/directives.yaml` (2026-11-20 history notice) and `source/federation.yaml` (link notes, total_sites 26)
 
