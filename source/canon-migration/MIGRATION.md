@@ -40,3 +40,7 @@ Note: `source/directives.yaml` and `source/federation.yaml` in this hub are earl
 Not migrated (site scaffolding, not canon data): index.html, loader.js, attestation.html, offline-archive.html, roger-free.html, FORK_THIS.md, README.md, netlify.toml, _redirects, nextxus-federation-v2.2.zip, CLAUDE-LIVING-LIBRARY-INSTRUCTIONS.txt, ROGER-FREE-INSTRUCTIONS.txt.
 
 Also left in the source repository because they were not on the migration list: .gitlab-ci.yml, HUMANCODEX_V2_CATHEDRAL.md.
+
+## Update, 16 December 2026
+
+`directives.yaml` in this folder was replaced by the ratified v2.0.0 publication copy (DIR-000 gate + DIR-001 to DIR-073). The migrated December 2025 list of 70 is kept byte for byte at `archive/directives-v1.0.0-dec2025.yaml`. The migration record above is unchanged.
